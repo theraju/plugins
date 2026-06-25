@@ -1,0 +1,15 @@
+{
+  "name": "video-note",
+  "version": "0.1.0",
+  "description": "Watch a video and save a consistently-formatted markdown note (frontmatter + topics + sections) to your notes repo, update the README index, and commit + push. Built on bradautomates' claude-video (watch) plugin.",
+  "author": {
+    "name": "theraju"
+  },
+  "homepage": "https://github.com/theraju/plugins",
+  "repository": "https://github.com/theraju/plugins",
+  "license": "MIT",
+  "keywords": ["video", "notes", "markdown", "knowledge-base", "youtube", "transcription", "watch"],
+  "dependencies": [
+    { "name": "watch", "marketplace": "claude-video" }
+  ]
+}
