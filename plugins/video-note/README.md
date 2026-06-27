@@ -84,6 +84,22 @@ your notes repo's remote. If there's no remote, it commits locally and tells you
 - Other `watch` flags (`--max-frames`, `--resolution`, `--fps`, `--whisper`, `--no-whisper`) pass
   straight through.
 
+## Tips
+
+**Long videos → re-run focused on a section.** Frame coverage scales inversely with length: a
+full-video pass caps at ~80 frames, so a 30-, 60-, or 99-minute talk/podcast samples only ~1 frame
+every 20–75s. The transcript is still complete, but on-screen detail (slides, demos, diagrams)
+between frames can be missed. When you want a particular part captured precisely, re-run focused on
+that range for a much denser pass:
+
+```
+/video-note <url> --start 12:00 --end 18:30
+```
+
+The transcript is auto-filtered to the same window, and frame timestamps stay on the real video
+timeline. Use this for any specific moment ("the part about pricing", "the live demo") or whenever a
+full-video note felt thin in one region.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE). The `watch` dependency is MIT © Bradley Bonanno.
